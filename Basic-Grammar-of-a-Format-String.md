@@ -10,7 +10,7 @@ Text-Char ::= <Any Char  >
 Note: `{` and `}` are allowed but are treated as if they are opening and closing braces. 
 
 **Arg Hole**
-`OpeningBrace Index Alignment? Format? ClosingBrace`
+`OpeningBrace Index Alignment? Format? ClosingBrace`   
 Note: There is no optional whitespace after the opening brace.
 
 **Arg Index**
