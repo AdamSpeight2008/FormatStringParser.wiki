@@ -1,0 +1,22 @@
+**Format String Parser** parses format strings into a simple object model, so further analysis can be performed. eg An arg index is out of range.
+
+An example format string: `"a: {0,-1:X2}"`
+Is parsed into the following object model.
+```
+ FormatString
+   Text
+   ArgHole
+     OpeningBrace
+     Missing
+     ArgIndex
+       Digits
+     Empty
+     ArgAlignment
+       Comma
+       Minus
+       Digits
+     ArgFormat
+       Colon
+       Text
+     ClosingBrace
+```
