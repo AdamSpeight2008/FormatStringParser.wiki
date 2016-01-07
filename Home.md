@@ -7,7 +7,7 @@ Is parsed into the following [object model](https://github.com/AdamSpeight2008/F
    Text
    ArgHole
      OpeningBrace
-     Missing
+     Empty
      ArgIndex
        Digits
      Empty
